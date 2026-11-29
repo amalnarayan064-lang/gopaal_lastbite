@@ -53,6 +53,7 @@ Usage - Test ESP32 CAM module by uploading the WebCamServer example code (Rememb
 
 List tutorials, libraries, datasets, open-source projects, and other resources used.
 - Online websites for ESP32 CAM Usage and Programming
+- esp32camera, dfplayermini, hardwareserial (libraries used)
 
 ## 9. Declaration
 
