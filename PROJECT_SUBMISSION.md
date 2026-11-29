@@ -2,15 +2,15 @@
 
 ## 1. Team details
 
-- **Team name:**
-- **Team leader:**
-- **Team members:**
-- **College / institution:**
-- **Contact email or phone (team leader):**
+- **Team name: Gopaal**
+- **Team leader: Amal Narayan**
+- **Team members: Roshan Thankachan, Pranav G Nair**
+- **College / institution: Mar Athanasius College of Engineering, Kothamangalam**
+- **Contact email or phone (team leader): amalnarayan064@gmail.com / 9048372356**
 
 ## 2. Project overview
 
-- **Project title:**
+- **Project title: Last Bite**
 - **Problem statement:**
 - **Proposed solution:**
 - **Who benefits from this project?**
